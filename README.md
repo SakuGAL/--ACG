@@ -392,6 +392,8 @@ ACG嘤嘤怪：https://acgyyg.ru/
 （网盘直装）
 绅士天堂：https://www.gogalgame.com/
 （难进，登陆后网盘安装）
+SakuGAL：https://sakugal.com/
+（免费直下，每日更新）
 ACGC:https://acg.arenhc.com/
 （麻烦）
 灵梦御所：https://blog.reimu.net/
